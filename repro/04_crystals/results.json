@@ -1,0 +1,34 @@
+{
+ "cs_intact_so25": -46.9172,
+ "full_intact_so25": 10.4896,
+ "hn_intact_so25": 4.4182,
+ "nea_cs": -175.917,
+ "nea_intact": -206.0421,
+ "rel_intact_so25": -5.9903,
+ "input_sizes": {
+  "cs_intact_so25.npz": [
+   2,
+   57949
+  ],
+  "full_intact_so25.npz": [
+   2,
+   44965
+  ],
+  "hn_intact_so25.npz": [
+   2,
+   43729
+  ],
+  "nea_cs.npz": [
+   2,
+   7537
+  ],
+  "nea_intact.npz": [
+   2,
+   25825
+  ],
+  "rel_intact_so25.npz": [
+   2,
+   51706
+  ]
+ }
+}

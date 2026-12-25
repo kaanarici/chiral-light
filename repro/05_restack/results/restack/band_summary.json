@@ -1,0 +1,21 @@
+{
+ "wavelengths": 36,
+ "working_window": {
+  "0": [
+   5.36,
+   13.97
+  ],
+  "0.05": [
+   1.15,
+   7.94
+  ]
+ },
+ "above_one_degree_with_0_05": {
+  "narrow": 36,
+  "working": 36,
+  "wide": 34
+ },
+ "simulated_largest": 0.0,
+ "widest_bracket": 0.0003204345703125,
+ "rms_all": 0.163
+}

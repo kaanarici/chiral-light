@@ -1,0 +1,1511 @@
+{
+  "archive_entries": 92552,
+  "inspected_subsets": 8,
+  "by_file_format_runs": {
+    "csv (.csv)": 67,
+    "column_dat (.dat)": 18
+  },
+  "verified_measurement_version": "0.9.7",
+  "archive_subsets": {
+    "CNRS": 1052,
+    "EMPA": 770,
+    "HKUST-A": 21,
+    "HKUST-B": 499,
+    "IKFT": 64,
+    "INT": 19796,
+    "LBNL-A": 39557,
+    "LBNL-B": 28765,
+    "LBNL-C": 342,
+    "LBNL-D": 1348,
+    "USC": 338
+  },
+  "inspected": 71362,
+  "distinct": 68899,
+  "distinct_by_subset": {
+    "LBNL-A": 37810,
+    "LBNL-B": 28765,
+    "EMPA": 729,
+    "USC": 338,
+    "HKUST-A": 21,
+    "HKUST-B": 499,
+    "IKFT": 63,
+    "LBNL-D": 674
+  },
+  "duplicates": {
+    "extra": {
+      "LBNL-A": 1747,
+      "EMPA": 41,
+      "IKFT": 1,
+      "LBNL-D": 674
+    },
+    "D_aligned": 674,
+    "A_intervals": {
+      "17->17": {
+        "first": [
+          709,
+          710
+        ],
+        "last": [
+          709,
+          710
+        ],
+        "same_index": false
+      },
+      "16->18": {
+        "first": [
+          0,
+          0
+        ],
+        "last": [
+          875,
+          875
+        ],
+        "same_index": true
+      },
+      "13->26": {
+        "first": [
+          0,
+          0
+        ],
+        "last": [
+          869,
+          869
+        ],
+        "same_index": true
+      }
+    },
+    "extra_total": 2463,
+    "D_percent": 50.0,
+    "EMPA_aligned": 41,
+    "A_overlap": {
+      "17->17": 1,
+      "16->18": 876,
+      "13->26": 870
+    }
+  },
+  "source": {
+    "package": "0.9.7",
+    "setter_lines": [
+      116,
+      118
+    ],
+    "ingestion_lines": {
+      "31": "primary_wavelength=1.23984, secondary_wavelength=None",
+      "32": "perovskite_db.set_xray(xray_info=xray_info)",
+      "35": "self._parse_LBNL_B(xray_info=xray_info)",
+      "45": "db_B.set_xray(xray_info=xray_info)"
+    },
+    "primary_secondary": {
+      "Cu": [
+        1.54439,
+        1.54056
+      ],
+      "Mo": [
+        0.71359,
+        0.7093
+      ],
+      "Cr": [
+        2.29361,
+        2.2897
+      ],
+      "Fe": [
+        1.93998,
+        1.93604
+      ],
+      "Co": [
+        1.79285,
+        1.78896
+      ],
+      "Ag": [
+        0.563813,
+        0.559421
+      ]
+    },
+    "cu_d_bias_percent": 0.24861089473957598
+  },
+  "prior": {
+    "single": 908,
+    "groups": 13,
+    "records": 27,
+    "metadata_counts": {
+      "`1.23984`, secondary `None`": 68322,
+      "`1.5406`, secondary `1.54439`": 9838,
+      "`1.2083899974822998`, secondary `1.2079299688339233`": 9568,
+      "`1.54439`, secondary `1.54056`": 3040,
+      "`None`, secondary `None`": 830,
+      "`1.54056`, secondary `None`": 84,
+      "`1.5418`, secondary `None`": 78,
+      "`0.7093`, secondary `0.71359`": 71,
+      "`1.5406`, secondary `None`": 60,
+      "`1.5405`, secondary `1.5443`": 44
+    },
+    "sources": {
+      "CNRS": 27
+    },
+    "conflicts": 6,
+    "conflict_records": 13,
+    "kept": 888
+  },
+  "emission": {
+    "by_subset": {
+      "EMPA": 729,
+      "USC": 338,
+      "HKUST-A": 21,
+      "HKUST-B": 499,
+      "IKFT": 63,
+      "LBNL-D": 674
+    },
+    "distinct": 2324,
+    "entries": 3040,
+    "entries_by_subset": {
+      "EMPA": 770,
+      "USC": 338,
+      "HKUST-A": 21,
+      "HKUST-B": 499,
+      "IKFT": 64,
+      "LBNL-D": 1348
+    }
+  },
+  "wavelength": {
+    "peak": {
+      "runs": {
+        "Cu": 65,
+        "10keV": 13,
+        "unresolved": 7
+      },
+      "entries": {
+        "Cu": 55219,
+        "10keV": 8026,
+        "unresolved": 5077
+      },
+      "new_distinct": {
+        "Cu": 54342,
+        "10keV": 8026,
+        "unresolved": 4207
+      },
+      "distinct_endpoints": {
+        "Cu": 64,
+        "10keV": 13,
+        "unresolved": 7
+      },
+      "Cu_percent_of_archive": 59.662676117209784
+    },
+    "classification": {
+      "runs": {
+        "Cu": 67,
+        "10keV": 13,
+        "unresolved": 5
+      },
+      "entries": {
+        "Cu": 57870,
+        "10keV": 8026,
+        "unresolved": 2426
+      },
+      "new_distinct": {
+        "Cu": 56123,
+        "10keV": 8026,
+        "unresolved": 2426
+      },
+      "Cu_percent_of_archive": 62.52701184199153
+    },
+    "strict_peak": {
+      "runs": {
+        "Cu": 65,
+        "10keV": 12,
+        "unresolved": 8
+      },
+      "entries": {
+        "Cu": 55219,
+        "10keV": 7593,
+        "unresolved": 5510
+      },
+      "new_distinct": {
+        "Cu": 54342,
+        "10keV": 7593,
+        "unresolved": 4640
+      }
+    },
+    "last5_peak": {
+      "runs": {
+        "Cu": 64,
+        "10keV": 13,
+        "unresolved": 8
+      },
+      "entries": {
+        "Cu": 54450,
+        "10keV": 8026,
+        "unresolved": 5846
+      },
+      "new_distinct": {
+        "Cu": 53573,
+        "10keV": 8026,
+        "unresolved": 4976
+      }
+    },
+    "all_frame_peak": {
+      "runs": {
+        "Cu": 67,
+        "10keV": 13,
+        "unresolved": 5
+      },
+      "entries": {
+        "Cu": 57870,
+        "10keV": 8026,
+        "unresolved": 2426
+      },
+      "new_distinct": {
+        "Cu": 56123,
+        "10keV": 8026,
+        "unresolved": 2426
+      }
+    },
+    "by_subset": {
+      "LBNL-A": {
+        "peak": {
+          "Cu": {
+            "runs": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              27,
+              28,
+              29
+            ],
+            "distinct_endpoints": 28,
+            "entries": 26454,
+            "distinct": 25577
+          },
+          "10keV": {
+            "runs": [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              45,
+              46,
+              47,
+              48
+            ],
+            "distinct_endpoints": 13,
+            "entries": 8026,
+            "distinct": 8026
+          },
+          "unresolved": {
+            "runs": [
+              26,
+              30,
+              31,
+              32,
+              42,
+              43,
+              44
+            ],
+            "distinct_endpoints": 7,
+            "entries": 5077,
+            "distinct": 4207
+          }
+        },
+        "classification": {
+          "Cu": {
+            "runs": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "distinct_endpoints": 30,
+            "entries": 29105,
+            "distinct": 27358
+          },
+          "10keV": {
+            "runs": [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              45,
+              46,
+              47,
+              48
+            ],
+            "distinct_endpoints": 13,
+            "entries": 8026,
+            "distinct": 8026
+          },
+          "unresolved": {
+            "runs": [
+              31,
+              32,
+              42,
+              43,
+              44
+            ],
+            "distinct_endpoints": 5,
+            "entries": 2426,
+            "distinct": 2426
+          }
+        },
+        "strict_peak": {
+          "Cu": {
+            "runs": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              27,
+              28,
+              29
+            ],
+            "distinct_endpoints": 28,
+            "entries": 26454,
+            "distinct": 25577
+          },
+          "10keV": {
+            "runs": [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              45,
+              46,
+              47
+            ],
+            "distinct_endpoints": 12,
+            "entries": 7593,
+            "distinct": 7593
+          },
+          "unresolved": {
+            "runs": [
+              26,
+              30,
+              31,
+              32,
+              42,
+              43,
+              44,
+              48
+            ],
+            "distinct_endpoints": 8,
+            "entries": 5510,
+            "distinct": 4640
+          }
+        },
+        "last5_peak": {
+          "Cu": {
+            "runs": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              27,
+              28,
+              29
+            ],
+            "distinct_endpoints": 28,
+            "entries": 26454,
+            "distinct": 25577
+          },
+          "10keV": {
+            "runs": [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              45,
+              46,
+              47,
+              48
+            ],
+            "distinct_endpoints": 13,
+            "entries": 8026,
+            "distinct": 8026
+          },
+          "unresolved": {
+            "runs": [
+              26,
+              30,
+              31,
+              32,
+              42,
+              43,
+              44
+            ],
+            "distinct_endpoints": 7,
+            "entries": 5077,
+            "distinct": 4207
+          }
+        },
+        "all_frame_peak": {
+          "Cu": {
+            "runs": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "distinct_endpoints": 30,
+            "entries": 29105,
+            "distinct": 27358
+          },
+          "10keV": {
+            "runs": [
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              45,
+              46,
+              47,
+              48
+            ],
+            "distinct_endpoints": 13,
+            "entries": 8026,
+            "distinct": 8026
+          },
+          "unresolved": {
+            "runs": [
+              31,
+              32,
+              42,
+              43,
+              44
+            ],
+            "distinct_endpoints": 5,
+            "entries": 2426,
+            "distinct": 2426
+          }
+        }
+      },
+      "LBNL-B": {
+        "peak": {
+          "Cu": {
+            "runs": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35
+            ],
+            "distinct_endpoints": 36,
+            "entries": 28765,
+            "distinct": 28765
+          },
+          "10keV": {
+            "runs": [],
+            "distinct_endpoints": 0,
+            "entries": 0,
+            "distinct": 0
+          },
+          "unresolved": {
+            "runs": [],
+            "distinct_endpoints": 0,
+            "entries": 0,
+            "distinct": 0
+          }
+        },
+        "classification": {
+          "Cu": {
+            "runs": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35
+            ],
+            "distinct_endpoints": 36,
+            "entries": 28765,
+            "distinct": 28765
+          },
+          "10keV": {
+            "runs": [],
+            "distinct_endpoints": 0,
+            "entries": 0,
+            "distinct": 0
+          },
+          "unresolved": {
+            "runs": [],
+            "distinct_endpoints": 0,
+            "entries": 0,
+            "distinct": 0
+          }
+        },
+        "strict_peak": {
+          "Cu": {
+            "runs": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35
+            ],
+            "distinct_endpoints": 36,
+            "entries": 28765,
+            "distinct": 28765
+          },
+          "10keV": {
+            "runs": [],
+            "distinct_endpoints": 0,
+            "entries": 0,
+            "distinct": 0
+          },
+          "unresolved": {
+            "runs": [],
+            "distinct_endpoints": 0,
+            "entries": 0,
+            "distinct": 0
+          }
+        },
+        "last5_peak": {
+          "Cu": {
+            "runs": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35
+            ],
+            "distinct_endpoints": 35,
+            "entries": 27996,
+            "distinct": 27996
+          },
+          "10keV": {
+            "runs": [],
+            "distinct_endpoints": 0,
+            "entries": 0,
+            "distinct": 0
+          },
+          "unresolved": {
+            "runs": [
+              28
+            ],
+            "distinct_endpoints": 1,
+            "entries": 769,
+            "distinct": 769
+          }
+        },
+        "all_frame_peak": {
+          "Cu": {
+            "runs": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35
+            ],
+            "distinct_endpoints": 36,
+            "entries": 28765,
+            "distinct": 28765
+          },
+          "10keV": {
+            "runs": [],
+            "distinct_endpoints": 0,
+            "entries": 0,
+            "distinct": 0
+          },
+          "unresolved": {
+            "runs": [],
+            "distinct_endpoints": 0,
+            "entries": 0,
+            "distinct": 0
+          }
+        }
+      }
+    },
+    "total_runs": 85,
+    "inspected_entries": 68322,
+    "inspected_distinct": 66575,
+    "by_grid": {
+      "Cu": {
+        "runs": 67,
+        "entries": 57870,
+        "distinct": 56123
+      },
+      "angular": {
+        "runs": 18,
+        "entries": 10452,
+        "distinct": 10452
+      }
+    },
+    "competing_blocks": [
+      {
+        "subset": "LBNL-A",
+        "run": 23,
+        "Cu": 14,
+        "native": 2
+      }
+    ],
+    "unresolved_endpoints": [
+      {
+        "run": 26,
+        "entries": 1844,
+        "new_distinct": 974,
+        "blocks_Cu": 4,
+        "blocks_native": 0,
+        "blocks_unresolved": 15
+      },
+      {
+        "run": 30,
+        "entries": 807,
+        "new_distinct": 807,
+        "blocks_Cu": 8,
+        "blocks_native": 0,
+        "blocks_unresolved": 8
+      },
+      {
+        "run": 31,
+        "entries": 647,
+        "new_distinct": 647,
+        "blocks_Cu": 0,
+        "blocks_native": 0,
+        "blocks_unresolved": 12
+      },
+      {
+        "run": 32,
+        "entries": 429,
+        "new_distinct": 429,
+        "blocks_Cu": 0,
+        "blocks_native": 0,
+        "blocks_unresolved": 8
+      },
+      {
+        "run": 42,
+        "entries": 449,
+        "new_distinct": 449,
+        "blocks_Cu": 0,
+        "blocks_native": 2,
+        "blocks_unresolved": 6
+      },
+      {
+        "run": 43,
+        "entries": 308,
+        "new_distinct": 308,
+        "blocks_Cu": 0,
+        "blocks_native": 0,
+        "blocks_unresolved": 6
+      },
+      {
+        "run": 44,
+        "entries": 593,
+        "new_distinct": 593,
+        "blocks_Cu": 0,
+        "blocks_native": 2,
+        "blocks_unresolved": 9
+      }
+    ],
+    "max_parser_replay_error_deg": 1.4210854715202004e-14,
+    "max_reprojection_error": 8.881784197001252e-16,
+    "max_cu_grid_error": 1.7763568394002505e-15,
+    "min_competing_error": 4.926051397902143e-07,
+    "sensitivity_changes": {
+      "strict_peak": [
+        {
+          "subset": "LBNL-A",
+          "run": 48,
+          "entries": 433
+        }
+      ],
+      "last5_peak": [
+        {
+          "subset": "LBNL-B",
+          "run": 28,
+          "entries": 769
+        }
+      ]
+    },
+    "trial_wavelengths": [
+      1.23984,
+      1.54056,
+      1.5418366666666667,
+      1.54439
+    ],
+    "q_bias_percent": 24.56365337462898,
+    "d_bias_percent": -19.71975990520528,
+    "ka1_repair_d_bias_percent": -0.24799435375779666,
+    "distinct_csv_grids": 8,
+    "distinct_angular_grids": 3,
+    "distinct_grids": {
+      "LBNL-A": 8,
+      "LBNL-B": 3
+    },
+    "LBNL-B_Cu": {
+      "angles": [
+        14.082118498711534,
+        15.03148285412745
+      ],
+      "d_Cu": [
+        5.903695744709651,
+        6.299488383115088
+      ],
+      "d_10keV": [
+        4.739501118319087,
+        5.0572443987084945
+      ]
+    },
+    "LBNL-A_Cu": {
+      "angles": [
+        13.86577200062817,
+        14.225563785561496
+      ],
+      "d_Cu": [
+        6.236288418274165,
+        6.39728732388846
+      ],
+      "d_10keV": [
+        5.0065073151943755,
+        5.135757623171523
+      ]
+    },
+    "LBNL-A_10keV": {
+      "angles": [
+        11.1,
+        11.66
+      ],
+      "d_Cu": [
+        7.602050338334727,
+        7.9842846121334645
+      ],
+      "d_10keV": [
+        6.102944263742272,
+        6.409802856472495
+      ]
+    },
+    "dense_matches_A": {
+      "0b4fc7f8139cf04fa1374addd4c6f1b973088074bc4f0c398e34264e4d0def5c": [
+        1.54439
+      ],
+      "53d0b8bb5cb22ca7356222acf8ec24bbe31bbf068715d047c57b0c60642f9690": [
+        1.54439
+      ],
+      "cab8d81f5b9e51cc3b17c214f4ab7f511303a0176ed10778c9169412ff5738b0": [
+        1.54439
+      ],
+      "5728aa6822f51d2a41e3cde9f795d19c490771b8a2f7711d1970d2f74883918e": [
+        1.54439
+      ],
+      "7459533ce64689478285fa0f14e99dd27757ae4c4661c9b2cb71df89360dcc0c": [
+        1.54439
+      ],
+      "2bbc4c74531da0e452a191ca8a6fdaa24c5f82428f8ff2f530c6e619b3a23caa": [],
+      "6ee902437d9d011900ba1a077d3b2da05818eb47b5c227b88020ce2527962aed": [],
+      "579002a5d607071238008bbc045c1668b0a4e344d60058619b116fb4746fc1d6": [],
+      "16989b23dfdae626f81c945a3c3eca9315aabf803aba1f409dccfe9b6e06bdf6": [
+        1.54439
+      ],
+      "7af5de1f845933ec90a8d4f43a883e35ed12adbe544d5a055a0318ff44b764d3": [
+        1.54439
+      ],
+      "3e499999acfd5078d227f8e849c594a506eb44e460f1f98741760f7e5560c0a1": [
+        1.54439
+      ]
+    }
+  },
+  "distinct_with_sg": {
+    "EMPA": 445,
+    "USC": 125
+  },
+  "empa": {
+    "candidate": {
+      "n": 163,
+      "hits": 137,
+      "additional_order": 78,
+      "multiple_pairs": 12,
+      "pbi2_window": 53,
+      "median_angles_deg": [
+        15.3192,
+        30.903999
+      ]
+    },
+    "positive": {
+      "n": 41,
+      "hits": 41,
+      "additional_order": 40,
+      "multiple_pairs": 0,
+      "pbi2_window": 41,
+      "median_angles_deg": [
+        14.1087,
+        28.422501
+      ]
+    },
+    "negative": {
+      "n": 25,
+      "hits": 0,
+      "additional_order": 0,
+      "multiple_pairs": 0,
+      "pbi2_window": 25
+    },
+    "0-40": {
+      "n": 41,
+      "hits": 41,
+      "additional_order": 20,
+      "multiple_pairs": 1,
+      "pbi2_window": 41,
+      "median_angles_deg": [
+        14.2601,
+        28.785601
+      ]
+    },
+    "123-163": {
+      "n": 41,
+      "hits": 33,
+      "additional_order": 13,
+      "multiple_pairs": 2,
+      "pbi2_window": 1,
+      "median_angles_deg": [
+        15.3192,
+        30.873699
+      ]
+    },
+    "241-281": {
+      "n": 41,
+      "hits": 24,
+      "additional_order": 24,
+      "multiple_pairs": 1,
+      "pbi2_window": 4,
+      "median_angles_deg": [
+        15.5613,
+        31.267099
+      ]
+    },
+    "323-363": {
+      "n": 40,
+      "hits": 39,
+      "additional_order": 21,
+      "multiple_pairs": 8,
+      "pbi2_window": 7,
+      "median_angles_deg": [
+        15.3192,
+        30.9342
+      ]
+    },
+    "216-240": {
+      "n": 25,
+      "hits": 0,
+      "additional_order": 0,
+      "multiple_pairs": 0,
+      "pbi2_window": 25
+    },
+    "41-81": {
+      "n": 41,
+      "hits": 41,
+      "additional_order": 40,
+      "multiple_pairs": 0,
+      "pbi2_window": 41,
+      "median_angles_deg": [
+        14.1087,
+        28.422501
+      ]
+    },
+    "unlabelled_in_blocks": [
+      339
+    ],
+    "PbBr2_reference": {
+      "110": 14.37,
+      "220": 28.96,
+      "difference": -0.012420751058670021,
+      "110_relative": 3,
+      "220_relative": 55,
+      "max_relative": 100,
+      "ratio_pass": true,
+      "nominal_prominence_pass": false
+    },
+    "PbCl2_reference": {
+      "110": 15.17,
+      "201_220": 30.64,
+      "difference": 0.025657683942807097,
+      "110_relative": 1,
+      "201_220_relative": 20,
+      "max_relative": 100,
+      "ratio_pass": true,
+      "nominal_prominence_pass": false
+    },
+    "binary_distinct": 188,
+    "sensitivity": [
+      {
+        "prominence": 0.06,
+        "tolerance": 0.15,
+        "candidate": 137,
+        "positive": 41,
+        "negative": 1
+      },
+      {
+        "prominence": 0.06,
+        "tolerance": 0.25,
+        "candidate": 143,
+        "positive": 41,
+        "negative": 1
+      },
+      {
+        "prominence": 0.06,
+        "tolerance": 0.35,
+        "candidate": 143,
+        "positive": 41,
+        "negative": 1
+      },
+      {
+        "prominence": 0.08,
+        "tolerance": 0.15,
+        "candidate": 128,
+        "positive": 41,
+        "negative": 0
+      },
+      {
+        "prominence": 0.08,
+        "tolerance": 0.25,
+        "candidate": 137,
+        "positive": 41,
+        "negative": 0
+      },
+      {
+        "prominence": 0.08,
+        "tolerance": 0.35,
+        "candidate": 137,
+        "positive": 41,
+        "negative": 0
+      },
+      {
+        "prominence": 0.1,
+        "tolerance": 0.15,
+        "candidate": 127,
+        "positive": 41,
+        "negative": 0
+      },
+      {
+        "prominence": 0.1,
+        "tolerance": 0.25,
+        "candidate": 133,
+        "positive": 41,
+        "negative": 0
+      },
+      {
+        "prominence": 0.1,
+        "tolerance": 0.35,
+        "candidate": 134,
+        "positive": 41,
+        "negative": 0
+      }
+    ]
+  },
+  "usc": {
+    "al_sg25": 95,
+    "fcc_angles": {
+      "111": 38.47248027521869,
+      "200": 44.72090743831512,
+      "220": 65.0968607096746,
+      "311": 78.22946817497727,
+      "222": 82.43630629197942,
+      "400": 99.08090479420441
+    },
+    "any_hits": [
+      181
+    ],
+    "by_line": {
+      "111": 0,
+      "200": 0,
+      "220": 1,
+      "311": 0,
+      "222": 0,
+      "400": 0
+    },
+    "counts": {
+      "near_33": 60,
+      "near_43": 95,
+      "near_45_8": 26,
+      "near_61_7": 94,
+      "near_50": 17,
+      "near_89": 61,
+      "near_94": 54
+    },
+    "any_coincidences": {
+      "181": "65.3640"
+    },
+    "two_breaks": 95,
+    "al_fraction_by_group": {
+      "missing": 74,
+      "25": 95
+    },
+    "si_400_ka1": 69.12514076333825,
+    "si_400_log_hits": 0,
+    "segment_bounds_deg": [
+      [
+        30.0,
+        66.1
+      ],
+      [
+        65.0,
+        69.7
+      ],
+      [
+        69.7,
+        110.1
+      ]
+    ],
+    "sensitivity": [
+      {
+        "prominence": 0.08,
+        "tolerance": 0.3,
+        "one_or_more": 13,
+        "two_or_more": 0,
+        "al111": 0
+      },
+      {
+        "prominence": 0.1,
+        "tolerance": 0.3,
+        "one_or_more": 2,
+        "two_or_more": 0,
+        "al111": 0
+      },
+      {
+        "prominence": 0.11666666666666665,
+        "tolerance": 0.3,
+        "one_or_more": 1,
+        "two_or_more": 0,
+        "al111": 0
+      },
+      {
+        "prominence": 0.15,
+        "tolerance": 0.3,
+        "one_or_more": 0,
+        "two_or_more": 0,
+        "al111": 0
+      },
+      {
+        "prominence": 0.11666666666666665,
+        "tolerance": 0.5,
+        "one_or_more": 1,
+        "two_or_more": 0,
+        "al111": 0
+      }
+    ],
+    "alloy_check": {
+      "n": 95,
+      "fraction_range": [
+        0.0722,
+        0.28190000000000004
+      ],
+      "host_Cu_225": 4,
+      "host_cubic_cell": 91,
+      "host_a_label_counts": {
+        "3.63": 35,
+        "3.64": 19,
+        "3.66": 10,
+        "3.62": 13,
+        "3.65": 12,
+        "3.43": 2
+      },
+      "pearson_r": 0.9712450599789467,
+      "slope_A": 0.21144404687642887,
+      "intercept_A": 3.614571614761672,
+      "a_range": [
+        3.6295467765250375,
+        3.676488555328732
+      ],
+      "other_line_counts": {
+        "200": 17,
+        "220": 0,
+        "311": 42,
+        "222": 63
+      },
+      "any_other": 67
+    },
+    "either_two_or_more": 0,
+    "linear_by_line": {
+      "111": 0,
+      "200": 24,
+      "220": 1,
+      "311": 0,
+      "222": 0,
+      "400": 0
+    },
+    "linear_two_or_more": 0
+  },
+  "controls": {
+    "A39_before_after": [
+      "10keV",
+      "Cu"
+    ],
+    "changed_Cu_grid": "review",
+    "corrected_EMPA_pair": [
+      1.54056,
+      1.54439
+    ],
+    "D0_one_intensity_changed": "separated",
+    "USC_planted": {
+      "111": 95,
+      "111+200": 95
+    },
+    "EMPA_planted": 25,
+    "PbBr2_three_stick_sensitivity": [
+      false,
+      true
+    ],
+    "USC_log_both": 87,
+    "USC_log_missed_hashes": [
+      "d412e31416f83cb45aab7d44478663d4f83473507afe3e4f20a2e3792dd4fcf9",
+      "6dee200157ea9e3f7fbd454ae599c479f1d61ef17aef883c01bfaffc24c45639",
+      "797b20cc3e291bbbef4753c7af5a89ef4384e66b84fdeab6714fd1c422508930",
+      "06ba5b74dd5c5e1a3f403442ecac8f7603434a6ebae6a41299e429b999466efa",
+      "cf6e4780a28e1788b3297b5ab5c07ac1eb6b1eb23dd358c599014c5d2780102c",
+      "80063ae13d4b0ede67a198b7e612f8275c0555146bd2639bc5ddab50dc51aeec",
+      "218ab388c98b0845656ca00c41157c3b3cf8a206db4ade4b9275374e31b54448",
+      "6e70f17807b1a0372ab15e0328abeb002bc5fbdfc2a4e15c9c673b4b0b78438b"
+    ],
+    "USC_log_missed_lines": {
+      "200": 8
+    },
+    "USC_log_missed_records": [
+      171,
+      190,
+      216,
+      231,
+      261,
+      264,
+      298,
+      301
+    ]
+  },
+  "parameters": {
+    "q_rounding": 6,
+    "dense_wavelength_A_start_stop_step_inclusive": [
+      0.5,
+      2.5,
+      1e-05
+    ],
+    "endpoint_frames": {
+      "LBNL-A": 5,
+      "LBNL-B": 50
+    },
+    "peak_score_min": 5,
+    "peak_dominance_min": 3,
+    "block_size": 50,
+    "expected_beam_keV": 10,
+    "reference_Al_spacegroup": 225,
+    "al_label_group": "25",
+    "EMPA_quantile": 0.2,
+    "EMPA_first_angle": [
+      13.5,
+      16.5
+    ],
+    "q_tolerance": 1e-12,
+    "grid_step_deg": 0.02,
+    "Cu_window_deg": [
+      13.85,
+      15.1
+    ],
+    "beam_window_deg": [
+      11.1,
+      12.2
+    ],
+    "Al_cell_A": 4.0495,
+    "EMPA_fraction": 0.08,
+    "EMPA_tolerance_deg": 0.25,
+    "USC_log_prominence": 0.11666666666666665,
+    "USC_tolerance_deg": 0.3
+  },
+  "software": {
+    "python": "3.14.3",
+    "implementation": "CPython",
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "seed": 7955886899546120877,
+  "sources": {
+    "forward.py": "db3671d0bb095c45ab5937c47c19ee058fe42db012d5ca9a986262969645c1d7",
+    "fields.py": "40522786d94916dd3268690674a4daa128c047a78cca4bd87057de0c776fe2ec",
+    "inverse.py": "57d3b60e1dcef4590630d7707065d5f5c1aea79ee1cf6f92ab9027321e22cc5e",
+    "hard_benchmark.py": "53d1e7044108a27bf6f494b51f59caa964d57d8e67f04083582921b9000ca9e3"
+  }
+}

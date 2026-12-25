@@ -1,0 +1,5 @@
+static dielectric tensor
+&inputph
+ prefix='x', outdir='./out', epsil=.true., trans=.false., zeu=.false., zue=.false., tr2_ph=1.0d-13, alpha_mix(1)=0.4, nmix_ph=8, fildyn='x.dyn'
+/
+0.0 0.0 0.0

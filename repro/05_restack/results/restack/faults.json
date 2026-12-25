@@ -1,0 +1,42 @@
+{
+ "two-row phase pairing": {
+  "clean": 8.726398359470977e-08,
+  "mutant": 0.7026684853870644,
+  "limit": 1e-07
+ },
+ "extra point in one R column": {
+  "clean": 2.6803102279870927e-06,
+  "mutant": 1.000002599441082,
+  "limit": 1e-05
+ },
+ "unreversed sheet order": {
+  "clean": 0.0,
+  "mutant": 1.8456,
+  "limit": 0
+ },
+ "wrong angular origin in scattering": {
+  "clean": 6.661338147750939e-16,
+  "mutant": 1.8544346474726712,
+  "limit": 1e-09
+ },
+ "nanotube sign at 45": {
+  "clean": 4.401701919931611e-05,
+  "mutant": 6.679903960423598,
+  "limit": 5.1e-05
+ },
+ "nanotube swapped settings": {
+  "clean": 2.8683114626363694e-13,
+  "mutant": 1.587011590690835,
+  "limit": 1e-08
+ },
+ "extra gain after port replay": {
+  "clean": 5.551115123125783e-16,
+  "mutant": 0.09102628776413846,
+  "limit": 1e-09
+ },
+ "changing weights outside hypothesis": {
+  "clean": 0.0,
+  "mutant": 0.9544317412200891,
+  "limit": 0
+ }
+}

@@ -1,0 +1,1246 @@
+{
+ "opxrd": {
+  "by_subset": {
+   "CNRS": {
+    "n": 1052,
+    "distinct": 1030,
+    "copies": 22,
+    "intensity_copies": 22,
+    "short_flat": 0
+   },
+   "EMPA": {
+    "n": 770,
+    "distinct": 729,
+    "copies": 41,
+    "intensity_copies": 41,
+    "short_flat": 0
+   },
+   "HKUST-A": {
+    "n": 21,
+    "distinct": 21,
+    "copies": 0,
+    "intensity_copies": 0,
+    "short_flat": 0
+   },
+   "HKUST-B": {
+    "n": 499,
+    "distinct": 499,
+    "copies": 0,
+    "intensity_copies": 0,
+    "short_flat": 0
+   },
+   "IKFT": {
+    "n": 64,
+    "distinct": 63,
+    "copies": 1,
+    "intensity_copies": 1,
+    "short_flat": 0
+   },
+   "INT": {
+    "n": 19796,
+    "distinct": 18213,
+    "copies": 1583,
+    "intensity_copies": 1786,
+    "short_flat": 5
+   },
+   "LBNL-A": {
+    "n": 39557,
+    "distinct": 37810,
+    "copies": 1747,
+    "intensity_copies": 1747,
+    "short_flat": 0
+   },
+   "LBNL-B": {
+    "n": 28765,
+    "distinct": 28765,
+    "copies": 0,
+    "intensity_copies": 0,
+    "short_flat": 0
+   },
+   "LBNL-C": {
+    "n": 342,
+    "distinct": 342,
+    "copies": 0,
+    "intensity_copies": 0,
+    "short_flat": 1
+   },
+   "LBNL-D": {
+    "n": 1348,
+    "distinct": 674,
+    "copies": 674,
+    "intensity_copies": 674,
+    "short_flat": 0
+   },
+   "USC": {
+    "n": 338,
+    "distinct": 338,
+    "copies": 0,
+    "intensity_copies": 0,
+    "short_flat": 0
+   }
+  },
+  "cross_subset": 0,
+  "label_classes": {
+   "CNRS": {
+    "other": 746,
+    "ordered Cu": 110,
+    "missing": 192,
+    "ordered Mo": 4
+   },
+   "INT": {
+    "ordered Cu": 9838,
+    "missing": 296,
+    "other": 23,
+    "ordered Mo": 71,
+    "reversed Ga beta": 9568
+   }
+  },
+  "dat_floors": [
+   10,
+   5004
+  ],
+  "axis": {
+   "count": 57870,
+   "n": 92552,
+   "pct": 62.53,
+   "ci95": [
+    62.21,
+    62.84
+   ]
+  },
+  "distinct": 56123,
+  "labelled": 0,
+  "peaks": {
+   "Cu": 67
+  },
+  "reversed_lines": {
+   "EMPA Cu": 770,
+   "HKUST-A Cu": 21,
+   "HKUST-B Cu": 499,
+   "IKFT Cu": 64,
+   "INT Co": 5,
+   "INT Ga beta": 9568,
+   "INT Cu": 3,
+   "INT Mo": 2,
+   "LBNL-D Cu": 1348,
+   "USC Cu": 338
+  },
+  "reversed_total": {
+   "count": 12618,
+   "n": 92552,
+   "pct": 13.63,
+   "ci95": [
+    13.41,
+    13.86
+   ]
+  },
+  "exact": 4068,
+  "rescaled": 41,
+  "copies": {
+   "count": 4109,
+   "n": 92552,
+   "pct": 4.44,
+   "ci95": [
+    4.31,
+    4.57
+   ]
+  },
+  "INT": [
+   19796,
+   1583,
+   41,
+   27
+  ],
+  "HKUST_B": [
+   414,
+   499
+  ],
+  "CNRS": [
+   70,
+   1052
+  ]
+ },
+ "affine": {
+  "n": 41,
+  "ratio_minus_one": [
+   -1.77e-07,
+   1.41e-07
+  ],
+  "max_residual": 8.574e-05
+ },
+ "crystal": {
+  "copies": {
+   "count": 298,
+   "n": 3758,
+   "pct": 7.93,
+   "ci95": [
+    7.11,
+    8.84
+   ]
+  },
+  "opxrd_rows_with_cu_ka2_reference": 789,
+  "column evidence": {
+   "loops right": 1018,
+   "loops undecided": 364,
+   "layout undecided": 14,
+   "loops swapped": 41,
+   "layout swapped": 36,
+   "integers": 23,
+   "poisson": 40,
+   "layout right": 1,
+   "loops peak_table": 3
+  },
+  "cod_corpus": {
+   "paired_files": 1320,
+   "peak_tables": [
+    "7707495",
+    "7707496",
+    "7707497"
+   ],
+   "continuous_1317": {
+    "count": 41,
+    "n": 1317,
+    "pct": 3.11,
+    "ci95": [
+     2.3,
+     4.2
+    ]
+   },
+   "continuous_1317_paper_bootstrap95": [
+    1.56,
+    4.96
+   ],
+   "classifications": {
+    "right": 1010,
+    "undecided": 266,
+    "swapped": 41
+   },
+   "outside_classifications": {
+    "right": 187,
+    "undecided": 83
+   },
+   "weight_match": {
+    "right": {
+     "none": 546,
+     "observed": 464
+    },
+    "swapped": {
+     "calculated": 35,
+     "none": 6
+    },
+    "undecided": {
+     "none": 212,
+     "observed": 43,
+     "calculated": 11
+    }
+   },
+   "weight_match_both_columns": {
+    "right": 134,
+    "undecided": 36,
+    "swapped": 3
+   },
+   "in_crystaldb": {
+    "count": 41,
+    "n": 1047,
+    "pct": 3.92,
+    "ci95": [
+     2.9,
+     5.27
+    ]
+   },
+   "outside_crystaldb": {
+    "count": 0,
+    "n": 270,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     1.4
+    ]
+   },
+   "papers": {
+    "count": 20,
+    "n": 515,
+    "pct": 3.88,
+    "ci95": [
+     2.53,
+     5.92
+    ]
+   },
+   "swapped_author_groups": 6,
+   "swapped_files_by_group": [
+    17,
+    12,
+    6,
+    3,
+    2,
+    1
+   ],
+   "layout5": {
+    "files": 51,
+    "classifications": {
+     "undecided": 14,
+     "swapped": 36,
+     "right": 1
+    },
+    "undecided_weight_match": {
+     "calculated": 11,
+     "none": 3
+    }
+   },
+   "software_files": {
+    "TOPAS": {
+     "count": 9,
+     "n": 83,
+     "pct": 10.84,
+     "ci95": [
+      5.81,
+      19.34
+     ]
+    },
+    "other": {
+     "count": 0,
+     "n": 938,
+     "pct": 0.0,
+     "ci95": [
+      0,
+      0.41
+     ]
+    },
+    "missing": {
+     "count": 32,
+     "n": 296,
+     "pct": 10.81,
+     "ci95": [
+      7.76,
+      14.86
+     ]
+    },
+    "other_undecided": 203,
+    "fisher_p": 1.0249e-10
+   },
+   "software_papers": {
+    "TOPAS": {
+     "count": 5,
+     "n": 41,
+     "pct": 12.2,
+     "ci95": [
+      5.32,
+      25.54
+     ]
+    },
+    "other": {
+     "count": 0,
+     "n": 337,
+     "pct": 0.0,
+     "ci95": [
+      0,
+      1.13
+     ]
+    },
+    "fisher_p": 1.1967e-05
+   }
+  },
+  "COD": {
+   "axis_flags": 2,
+   "axis_mismatch": {
+    "count": 2,
+    "n": 629,
+    "pct": 0.32,
+    "ci95": [
+     0.09,
+     1.15
+    ]
+   },
+   "clipped": {
+    "count": 0,
+    "n": 1171,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     0.33
+    ]
+   },
+   "noise_flags": 73,
+   "noise_judged": 1147,
+   "wrong_ids": [
+    "7204814",
+    "7227721"
+   ],
+   "realbind_agreement": 326,
+   "realbind_contradiction": 0,
+   "swapped_distinct_profiles": 40,
+   "CNRS_distinct_profiles": 37,
+   "CNRS_pairs": 40,
+   "outcomes": {
+    "undecided": 21,
+    "right": 9,
+    "swapped": 41,
+    "peak_table": 2
+   },
+   "swapped_columns": {
+    "count": 41,
+    "n": 1147,
+    "pct": 3.57,
+    "ci95": [
+     2.65,
+     4.81
+    ]
+   },
+   "CNRS": {
+    "count": 38,
+    "n": 1052,
+    "pct": 3.61,
+    "ci95": [
+     2.64,
+     4.92
+    ]
+   },
+   "overlap": {
+    "InformedXRD": {
+     "count": 0,
+     "n": 98,
+     "pct": 0.0,
+     "ci95": [
+      0,
+      3.77
+     ]
+    },
+    "RealBind": {
+     "count": 28,
+     "n": 698,
+     "pct": 4.01,
+     "ci95": [
+      2.79,
+      5.74
+     ]
+    },
+    "Paschapur": {
+     "count": 28,
+     "n": 667,
+     "pct": 4.2,
+     "ci95": [
+      2.92,
+      6.0
+     ]
+    }
+   }
+  },
+  "RRUFF": {
+   "axis_flags": 2,
+   "axis_mismatch": {
+    "count": 0,
+    "n": 558,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     0.68
+    ]
+   },
+   "clipped": {
+    "count": 2,
+    "n": 1062,
+    "pct": 0.19,
+    "ci95": [
+     0.05,
+     0.68
+    ]
+   },
+   "noise_flags": 2,
+   "noise_judged": 1056,
+   "copies": {
+    "count": 2,
+    "n": 1062,
+    "pct": 0.19,
+    "ci95": [
+     0.05,
+     0.68
+    ]
+   }
+  },
+  "POWBASE": {
+   "count": 0,
+   "n": 121,
+   "pct": 0.0,
+   "ci95": [
+    0,
+    3.08
+   ]
+  },
+  "DARA": {
+   "count": 0,
+   "n": 70,
+   "pct": 0.0,
+   "ci95": [
+    0,
+    5.2
+   ]
+  }
+ },
+ "small": {
+  "collections": {
+   "Nb-Ti-Zr-Cr-Mo library": {
+    "count": 0,
+    "n": 412,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     0.92
+    ]
+   },
+   "Mineral mixtures": {
+    "count": 0,
+    "n": 37,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     9.41
+    ]
+   },
+   "Dara": {
+    "count": 0,
+    "n": 70,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     5.2
+    ]
+   },
+   "XRD-AutoAnalyzer examples": {
+    "count": 0,
+    "n": 8,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     32.44
+    ]
+   },
+   "LC3 cement laboratory series": {
+    "count": 0,
+    "n": 20,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     16.11
+    ]
+   },
+   "P2-NaNiMnO2 synchrotron series": {
+    "count": 0,
+    "n": 219,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     1.72
+    ]
+   }
+  },
+  "pairs": {
+   "count": 0,
+   "n": 482,
+   "pct": 0.0,
+   "ci95": [
+    0,
+    0.79
+   ]
+  },
+  "patterns": 766
+ },
+ "structureless_entries": 957,
+ "scale": {
+  "n": 260,
+  "unclear": 38,
+  "false_positive": {
+   "count": 1,
+   "n": 222,
+   "pct": 0.45,
+   "ci95": [
+    0.08,
+    2.51
+   ]
+  },
+  "miss": {
+   "count": 2,
+   "n": 442,
+   "pct": 0.45,
+   "ci95": [
+    0.12,
+    1.63
+   ]
+  }
+ },
+ "heldout": {
+  "grid": {
+   "false_positive": {
+    "count": 0,
+    "n": 250,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     1.51
+    ]
+   },
+   "miss": {
+    "count": 0,
+    "n": 248,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     1.53
+    ]
+   }
+  },
+  "rescale": {
+   "miss": {
+    "count": 0,
+    "n": 250,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     1.51
+    ]
+   },
+   "false_positive": {
+    "count": 0,
+    "n": 154,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     2.43
+    ]
+   }
+  },
+  "regrid": {
+   "miss": {
+    "count": 1,
+    "n": 250,
+    "pct": 0.4,
+    "ci95": [
+     0.07,
+     2.23
+    ]
+   },
+   "false_positive": {
+    "count": 0,
+    "n": 154,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     2.43
+    ]
+   }
+  },
+  "smooth": {
+   "false_positive": {
+    "count": 1,
+    "n": 151,
+    "pct": 0.66,
+    "ci95": [
+     0.12,
+     3.66
+    ]
+   },
+   "miss": {
+    "count": 11,
+    "n": 150,
+    "pct": 7.33,
+    "ci95": [
+     4.14,
+     12.65
+    ]
+   }
+  },
+  "clip": {
+   "false_positive": {
+    "count": 0,
+    "n": 250,
+    "pct": 0.0,
+    "ci95": [
+     0,
+     1.51
+    ]
+   },
+   "miss": {
+    "count": 3,
+    "n": 250,
+    "pct": 1.2,
+    "ci95": [
+     0.41,
+     3.47
+    ]
+   }
+  },
+  "floor": {
+   "false_positive": {
+    "count": 10,
+    "n": 250,
+    "pct": 4.0,
+    "ci95": [
+     2.19,
+     7.21
+    ]
+   },
+   "miss": {
+    "count": 12,
+    "n": 240,
+    "pct": 5.0,
+    "ci95": [
+     2.88,
+     8.53
+    ]
+   }
+  }
+ },
+ "planted": {
+  "ka1": {
+   "crystal_system": {
+    "n": 689,
+    "ref": 57.91,
+    "alt": 57.91,
+    "diff": 0.0,
+    "lost": 9,
+    "won": 9,
+    "p": 1.0,
+    "clusters": 496,
+    "ci": [
+     -1.18,
+     1.18
+    ]
+   },
+   "space_group": {
+    "n": 689,
+    "ref": 38.9,
+    "alt": 38.61,
+    "diff": -0.29,
+    "lost": 9,
+    "won": 7,
+    "p": 0.803619384765625,
+    "clusters": 496,
+    "ci": [
+     -1.45,
+     0.97
+    ]
+   }
+  },
+  "ka2": {
+   "crystal_system": {
+    "n": 689,
+    "ref": 57.91,
+    "alt": 57.04,
+    "diff": -0.87,
+    "lost": 18,
+    "won": 12,
+    "p": 0.361594608053565,
+    "clusters": 496,
+    "ci": [
+     -2.64,
+     0.86
+    ]
+   },
+   "space_group": {
+    "n": 689,
+    "ref": 38.9,
+    "alt": 39.48,
+    "diff": 0.58,
+    "lost": 8,
+    "won": 12,
+    "p": 0.5034446716308594,
+    "clusters": 496,
+    "ci": [
+     -0.73,
+     1.94
+    ]
+   }
+  },
+  "opxrd_10keV_label": {
+   "crystal_system": {
+    "n": 688,
+    "ref": 57.85,
+    "alt": 32.99,
+    "diff": -24.85,
+    "lost": 229,
+    "won": 58,
+    "p": 3.3814397493129515e-25,
+    "clusters": 495,
+    "ci": [
+     -30.3,
+     -19.16
+    ]
+   },
+   "space_group": {
+    "n": 688,
+    "ref": 38.81,
+    "alt": 6.4,
+    "diff": -32.41,
+    "lost": 240,
+    "won": 17,
+    "p": 1.4152263439277283e-51,
+    "clusters": 495,
+    "ci": [
+     -36.87,
+     -27.77
+    ]
+   },
+   "majority_system": {
+    "count": 226,
+    "n": 688,
+    "pct": 32.85,
+    "ci95": [
+     29.44,
+     36.45
+    ]
+   }
+  },
+  "dose_-10.00%": {
+   "crystal_system": {
+    "n": 688,
+    "ref": 57.85,
+    "alt": 37.35,
+    "diff": -20.49,
+    "lost": 206,
+    "won": 65,
+    "p": 2.991422265186786e-18,
+    "clusters": 495,
+    "ci": [
+     -25.86,
+     -15.32
+    ]
+   },
+   "space_group": {
+    "n": 688,
+    "ref": 38.81,
+    "alt": 9.59,
+    "diff": -29.22,
+    "lost": 219,
+    "won": 18,
+    "p": 4.419603297728872e-45,
+    "clusters": 495,
+    "ci": [
+     -33.84,
+     -24.55
+    ]
+   }
+  },
+  "dose_-5.00%": {
+   "crystal_system": {
+    "n": 688,
+    "ref": 57.85,
+    "alt": 44.04,
+    "diff": -13.81,
+    "lost": 167,
+    "won": 72,
+    "p": 7.217560242238338e-10,
+    "clusters": 495,
+    "ci": [
+     -18.82,
+     -8.75
+    ]
+   },
+   "space_group": {
+    "n": 688,
+    "ref": 38.81,
+    "alt": 17.44,
+    "diff": -21.37,
+    "lost": 178,
+    "won": 31,
+    "p": 2.885001804865464e-26,
+    "clusters": 495,
+    "ci": [
+     -25.76,
+     -16.89
+    ]
+   }
+  },
+  "dose_-2.00%": {
+   "crystal_system": {
+    "n": 689,
+    "ref": 57.91,
+    "alt": 52.1,
+    "diff": -5.81,
+    "lost": 101,
+    "won": 61,
+    "p": 0.002086523487651973,
+    "clusters": 496,
+    "ci": [
+     -10.04,
+     -1.72
+    ]
+   },
+   "space_group": {
+    "n": 689,
+    "ref": 38.9,
+    "alt": 31.49,
+    "diff": -7.4,
+    "lost": 89,
+    "won": 38,
+    "p": 6.973664632067768e-06,
+    "clusters": 496,
+    "ci": [
+     -10.94,
+     -3.84
+    ]
+   }
+  },
+  "dose_-1.00%": {
+   "crystal_system": {
+    "n": 689,
+    "ref": 57.91,
+    "alt": 56.02,
+    "diff": -1.89,
+    "lost": 72,
+    "won": 59,
+    "p": 0.2944061565235134,
+    "clusters": 496,
+    "ci": [
+     -5.55,
+     1.81
+    ]
+   },
+   "space_group": {
+    "n": 689,
+    "ref": 38.9,
+    "alt": 35.56,
+    "diff": -3.34,
+    "lost": 58,
+    "won": 35,
+    "p": 0.02201858837392333,
+    "clusters": 496,
+    "ci": [
+     -6.29,
+     -0.42
+    ]
+   }
+  },
+  "dose_-0.50%": {
+   "crystal_system": {
+    "n": 689,
+    "ref": 57.91,
+    "alt": 57.04,
+    "diff": -0.87,
+    "lost": 51,
+    "won": 45,
+    "p": 0.6100682661051768,
+    "clusters": 496,
+    "ci": [
+     -4.12,
+     2.41
+    ]
+   },
+   "space_group": {
+    "n": 689,
+    "ref": 38.9,
+    "alt": 38.17,
+    "diff": -0.73,
+    "lost": 37,
+    "won": 32,
+    "p": 0.630456491786798,
+    "clusters": 496,
+    "ci": [
+     -3.23,
+     1.88
+    ]
+   }
+  },
+  "dose_-0.25%": {
+   "crystal_system": {
+    "n": 689,
+    "ref": 57.91,
+    "alt": 59.22,
+    "diff": 1.31,
+    "lost": 19,
+    "won": 28,
+    "p": 0.24296021728332562,
+    "clusters": 496,
+    "ci": [
+     -0.74,
+     3.66
+    ]
+   },
+   "space_group": {
+    "n": 689,
+    "ref": 38.9,
+    "alt": 38.46,
+    "diff": -0.44,
+    "lost": 21,
+    "won": 18,
+    "p": 0.7492586247608415,
+    "clusters": 496,
+    "ci": [
+     -2.26,
+     1.41
+    ]
+   }
+  },
+  "dose_+0.25%": {
+   "crystal_system": {
+    "n": 689,
+    "ref": 57.91,
+    "alt": 57.04,
+    "diff": -0.87,
+    "lost": 27,
+    "won": 21,
+    "p": 0.4708790136217118,
+    "clusters": 496,
+    "ci": [
+     -2.97,
+     1.18
+    ]
+   },
+   "space_group": {
+    "n": 689,
+    "ref": 38.9,
+    "alt": 39.91,
+    "diff": 1.02,
+    "lost": 14,
+    "won": 21,
+    "p": 0.31050465907901525,
+    "clusters": 496,
+    "ci": [
+     -0.73,
+     2.82
+    ]
+   }
+  },
+  "dose_+0.50%": {
+   "crystal_system": {
+    "n": 689,
+    "ref": 57.91,
+    "alt": 58.78,
+    "diff": 0.87,
+    "lost": 34,
+    "won": 40,
+    "p": 0.5613807442989819,
+    "clusters": 496,
+    "ci": [
+     -1.85,
+     3.6
+    ]
+   },
+   "space_group": {
+    "n": 689,
+    "ref": 38.9,
+    "alt": 39.62,
+    "diff": 0.73,
+    "lost": 28,
+    "won": 33,
+    "p": 0.6089207154048287,
+    "clusters": 496,
+    "ci": [
+     -1.9,
+     3.34
+    ]
+   }
+  },
+  "dose_+1.00%": {
+   "crystal_system": {
+    "n": 689,
+    "ref": 57.91,
+    "alt": 60.52,
+    "diff": 2.61,
+    "lost": 40,
+    "won": 58,
+    "p": 0.08541058911280434,
+    "clusters": 496,
+    "ci": [
+     -0.45,
+     5.96
+    ]
+   },
+   "space_group": {
+    "n": 689,
+    "ref": 38.9,
+    "alt": 40.78,
+    "diff": 1.89,
+    "lost": 35,
+    "won": 48,
+    "p": 0.1874598679661928,
+    "clusters": 496,
+    "ci": [
+     -0.88,
+     4.71
+    ]
+   }
+  },
+  "dose_+2.00%": {
+   "crystal_system": {
+    "n": 689,
+    "ref": 57.91,
+    "alt": 59.94,
+    "diff": 2.03,
+    "lost": 53,
+    "won": 67,
+    "p": 0.23520336797252467,
+    "clusters": 496,
+    "ci": [
+     -1.41,
+     5.41
+    ]
+   },
+   "space_group": {
+    "n": 689,
+    "ref": 38.9,
+    "alt": 40.93,
+    "diff": 2.03,
+    "lost": 42,
+    "won": 56,
+    "p": 0.18884671980890244,
+    "clusters": 496,
+    "ci": [
+     -1.04,
+     5.06
+    ]
+   }
+  },
+  "dose_+5.00%": {
+   "crystal_system": {
+    "n": 688,
+    "ref": 57.99,
+    "alt": 51.02,
+    "diff": -6.98,
+    "lost": 125,
+    "won": 77,
+    "p": 0.0008978142386493493,
+    "clusters": 495,
+    "ci": [
+     -11.75,
+     -2.11
+    ]
+   },
+   "space_group": {
+    "n": 688,
+    "ref": 38.95,
+    "alt": 30.96,
+    "diff": -7.99,
+    "lost": 111,
+    "won": 56,
+    "p": 2.505115608706493e-05,
+    "clusters": 495,
+    "ci": [
+     -12.36,
+     -3.64
+    ]
+   }
+  },
+  "dose_+10.00%": {
+   "crystal_system": {
+    "n": 686,
+    "ref": 58.16,
+    "alt": 46.06,
+    "diff": -12.1,
+    "lost": 178,
+    "won": 95,
+    "p": 5.736398806191934e-07,
+    "clusters": 494,
+    "ci": [
+     -17.53,
+     -6.6
+    ]
+   },
+   "space_group": {
+    "n": 686,
+    "ref": 39.07,
+    "alt": 21.72,
+    "diff": -17.35,
+    "lost": 172,
+    "won": 53,
+    "p": 7.346221844569783e-16,
+    "clusters": 494,
+    "ci": [
+     -22.42,
+     -12.29
+    ]
+   }
+  }
+ },
+ "natural": {
+  "extra": 8,
+  "reversed": 10,
+  "conflicts": 2,
+  "cs": {
+   "n": 782,
+   "ref": 36.32,
+   "alt": 36.32,
+   "diff": 0.0,
+   "lost": 1,
+   "won": 1,
+   "p": 1.0,
+   "clusters": 777,
+   "ci": [
+    -0.38,
+    0.38
+   ],
+   "dedup": 36.3,
+   "dedup_change": -0.0122
+  },
+  "sg": {
+   "n": 782,
+   "ref": 23.66,
+   "alt": 23.66,
+   "diff": 0.0,
+   "lost": 0,
+   "won": 0,
+   "p": 1.0,
+   "clusters": 777,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "dedup": 23.64,
+   "dedup_change": -0.0139
+  }
+ },
+ "informed": {
+  "bigru": {
+   "n": 473,
+   "ref": 10.78,
+   "alt": 10.36,
+   "diff": -0.42,
+   "lost": 26,
+   "won": 24,
+   "p": 0.887724827340783
+  },
+  "bilstm": {
+   "n": 473,
+   "ref": 8.67,
+   "alt": 8.46,
+   "diff": -0.21,
+   "lost": 20,
+   "won": 19,
+   "p": 1.0
+  },
+  "transformer": {
+   "n": 473,
+   "ref": 10.15,
+   "alt": 10.15,
+   "diff": 0.0,
+   "lost": 3,
+   "won": 3,
+   "p": 1.0
+  },
+  "cnn10": {
+   "n": 473,
+   "ref": 12.47,
+   "alt": 10.57,
+   "diff": -1.9,
+   "lost": 33,
+   "won": 24,
+   "p": 0.2892437471090205
+  },
+  "cnn11": {
+   "n": 473,
+   "ref": 11.63,
+   "alt": 11.42,
+   "diff": -0.21,
+   "lost": 29,
+   "won": 28,
+   "p": 1.0
+  },
+  "PatchTST": {
+   "n": 473,
+   "ref": 12.47,
+   "alt": 13.32,
+   "diff": 0.85,
+   "lost": 37,
+   "won": 41,
+   "p": 0.7343420330298468
+  }
+ }
+}

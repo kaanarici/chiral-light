@@ -1,0 +1,100 @@
+{
+ "two_sheets": {
+  "inside": true,
+  "stacks": 2000,
+  "median_abs_contrast": 0.05684479898404893,
+  "median_even": 1.5543122344752192e-15,
+  "max_even": 4.1272540940440194e-14,
+  "reflectance_median_max": [
+   0.6341003991977062,
+   0.9998594146646311
+  ]
+ },
+ "reflected_power": {
+  "inside": true,
+  "stacks": 2000,
+  "median_abs_contrast": 0.008997101088938315,
+  "median_even": 8.825405684032006e-17,
+  "max_even": 3.442561448581405e-14
+ },
+ "three_to_six_sheets": {
+  "inside": true,
+  "stacks": 2000,
+  "median_abs_contrast": 0.15743848565782598,
+  "median_even": 2.01574867908505e-15,
+  "max_even": 2.0272672429655358e-13
+ },
+ "fixed_thickness_patches": {
+  "inside": true,
+  "stacks": 2000,
+  "median_abs_contrast": 0.053003790721373054,
+  "median_even": 1.0941065419726388e-15,
+  "max_even": 2.8352320491364935e-13
+ },
+ "oblique_in_mirror_plane": {
+  "inside": true,
+  "stacks": 2000,
+  "median_abs_contrast": 0.0772288063165473,
+  "median_even": 1.1449174941446927e-16,
+  "max_even": 8.201772594418344e-15
+ },
+ "centred_cone": {
+  "inside": true,
+  "stacks": 2000,
+  "median_abs_contrast": 0.057861829256799405,
+  "median_even": 8.817274167738365e-17,
+  "max_even": 3.837208328860697e-15
+ },
+ "crossed_absorption_axes": {
+  "inside": false,
+  "stacks": 2000,
+  "median_abs_contrast": 0.1036547053221239,
+  "median_even": 0.054073197257200944,
+  "max_even": 0.8356577016644418
+ },
+ "elliptical_light": {
+  "inside": false,
+  "stacks": 2000,
+  "median_abs_contrast": 0.08699094424989698,
+  "median_even": 0.028287642048383733,
+  "max_even": 0.16867664411677508
+ },
+ "tilted_single_ray": {
+  "inside": false,
+  "stacks": 2000,
+  "median_abs_contrast": 0.06074747765580848,
+  "median_even": 0.008897484569381626,
+  "max_even": 0.45252243621413235
+ },
+ "patch_weights_change": {
+  "inside": false,
+  "stacks": 2000,
+  "median_abs_contrast": 0.04867365648763705,
+  "median_even": 0.0025715778872535478,
+  "max_even": 0.22540835652394914
+ },
+ "magnetized_sheets": {
+  "inside": false,
+  "stacks": 2000,
+  "median_abs_contrast": 0.06681982800544672,
+  "median_even": 0.01841582757835917,
+  "max_even": 0.5884953828188086
+ },
+ "one_degree_misplacement": {
+  "inside": false,
+  "stacks": 2000,
+  "median_abs_contrast": 0.05931519099672014,
+  "median_even": 0.0009919284563107006,
+  "max_even": 0.08268735198672317
+ },
+ "angular_law": {
+  "stacks": 2000,
+  "max_error": 2.220446049250313e-15,
+  "max_error_without_reflection": 2.4424906541753444e-15,
+  "max_radius": 0.9969583996511908
+ },
+ "solver": {
+  "airy": 3.397282455352979e-14,
+  "energy": 7.138734048339757e-14
+ }
+}

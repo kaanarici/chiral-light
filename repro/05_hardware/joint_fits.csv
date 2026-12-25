@@ -1,0 +1,141 @@
+tensor,effects,entrance_flake,switched,first_nm,parameters,angle_rms,overall,zero,minus90,even,even_removed
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,wave plate,70,25,1.981,0.065683,0.037819,0.023431,0.033466,0.853014
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,polarizer,70,25,1.980,0.066150,0.035653,0.021828,0.033146,0.855809
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,wave plate,70,25,1.981,0.069437,0.039600,0.039946,0.047085,0.709031
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,polarizer,70,25,1.981,0.063068,0.039929,0.033317,0.046713,0.713607
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",free per assembly,wave plate,70,36,1.981,0.063954,0.038760,0.022510,0.037280,0.817600
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",free per assembly,polarizer,70,36,1.980,0.057141,0.037332,0.023671,0.031973,0.865830
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",free per assembly,wave plate,70,32,1.981,0.073267,0.036008,0.025498,0.043464,0.752069
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",free per assembly,polarizer,70,32,1.981,0.067435,0.035214,0.024428,0.038538,0.805083
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,wave plate,230,25,1.980,0.454834,0.055437,0.047321,0.054474,0.610548
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,polarizer,230,25,1.980,0.453798,0.065697,0.035196,0.047913,0.698704
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,wave plate,230,25,1.349,0.433460,0.038195,0.066908,0.069753,0.361438
+published,"plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,polarizer,230,25,1.700,0.413014,0.042114,0.060483,0.071140,0.335788
+published,"plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",fixed,wave plate,70,25,3.256,0.060985,0.038194,0.015962,0.032864,0.858252
+published,"plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",fixed,polarizer,70,25,3.413,0.064191,0.034554,0.021877,0.030913,0.874578
+published,"plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",turning,wave plate,70,25,3.797,0.060346,0.040141,0.012318,0.035123,0.838097
+published,"plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",turning,polarizer,70,25,3.778,0.051441,0.035530,0.015003,0.034300,0.845590
+published,none,fixed,-,70,2,0.000,0.126569,0.033433,0.089063,0.087289,0.000000
+published,gain 0.02,fixed,-,70,3,0.000,0.119137,0.041369,0.069834,0.074785,0.265981
+published,"angles, prior only",fixed,-,70,14,3.818,0.089707,0.037653,0.024016,0.056993,0.573694
+published,plate 3.6/1 deg,fixed,wave plate,70,8,0.000,0.104454,0.040641,0.060081,0.061146,0.509297
+published,plate 3.6/1 deg,fixed,polarizer,70,8,0.000,0.101451,0.054351,0.042185,0.055888,0.590066
+published,plate 3.6/1 deg,turning,wave plate,70,8,0.000,0.113911,0.033634,0.096195,0.085701,0.036063
+published,plate 3.6/1 deg,turning,polarizer,70,8,0.000,0.108089,0.036028,0.076749,0.087418,-0.002961
+published,plate 10/3 deg,fixed,wave plate,70,8,0.000,0.071126,0.065801,0.024373,0.031239,0.871922
+published,plate 10/3 deg,fixed,polarizer,70,8,0.000,0.077069,0.074836,0.022734,0.041403,0.775018
+published,plate 10/3 deg,turning,wave plate,70,8,0.000,0.101634,0.035716,0.095435,0.084314,0.067009
+published,plate 10/3 deg,turning,polarizer,70,8,0.000,0.098448,0.040819,0.076918,0.084455,0.063878
+published,step 4 nm and gap 10 nm,fixed,-,70,6,0.000,0.110985,0.033433,0.089063,0.079842,0.163358
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,wave plate,70,33,1.980,0.035657,0.038222,0.018436,0.024895,0.918661
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,polarizer,70,33,1.980,0.036394,0.034358,0.023523,0.024159,0.923401
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,wave plate,70,33,1.980,0.041510,0.038348,0.027883,0.035801,0.831786
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,polarizer,70,33,1.980,0.040883,0.042602,0.025317,0.037553,0.814912
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 10 nm and gap 10 nm",fixed,wave plate,70,33,1.980,0.032070,0.039400,0.016008,0.023469,0.927710
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 10 nm and gap 10 nm",fixed,polarizer,70,33,1.980,0.035504,0.036483,0.020649,0.025748,0.912989
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 10 nm and gap 10 nm",turning,wave plate,70,33,1.980,0.034444,0.040989,0.015159,0.027774,0.898759
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 10 nm and gap 10 nm",turning,polarizer,70,33,1.980,0.028628,0.024960,0.027457,0.025083,0.917425
+"published, scaled within 0.10","gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,-,70,27,1.980,0.048687,0.040919,0.026775,0.041319,0.775931
+"published, scaled within 0.10","plate 3.6/1 deg + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,wave plate,70,32,1.980,0.038678,0.035411,0.020408,0.028729,0.891675
+"published, scaled within 0.10","plate 3.6/1 deg + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,polarizer,70,32,1.980,0.037816,0.031793,0.022452,0.026483,0.907952
+"published, scaled within 0.10","plate 3.6/1 deg + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,wave plate,70,32,1.981,0.049541,0.034881,0.041940,0.045128,0.732710
+"published, scaled within 0.10","plate 3.6/1 deg + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,polarizer,70,32,1.981,0.049500,0.040861,0.036199,0.047423,0.704835
+"published, scaled within 0.10",plate 3.6/1 deg + gain 0.02 + step 4 nm and gap 10 nm,fixed,wave plate,70,21,0.000,0.045080,0.036507,0.038794,0.032604,0.860481
+"published, scaled within 0.10",plate 3.6/1 deg + gain 0.02 + step 4 nm and gap 10 nm,fixed,polarizer,70,21,0.000,0.042797,0.046912,0.026662,0.027475,0.900925
+"published, scaled within 0.10",plate 3.6/1 deg + gain 0.02 + step 4 nm and gap 10 nm,turning,wave plate,70,21,0.000,0.061705,0.045331,0.069678,0.053554,0.623586
+"published, scaled within 0.10",plate 3.6/1 deg + gain 0.02 + step 4 nm and gap 10 nm,turning,polarizer,70,21,0.000,0.060622,0.044057,0.063678,0.056844,0.575914
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",fixed,wave plate,70,29,1.980,0.044882,0.037582,0.021623,0.033472,0.852958
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",fixed,polarizer,70,29,1.980,0.046155,0.035023,0.025062,0.035188,0.837494
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",turning,wave plate,70,29,1.981,0.054838,0.038158,0.038506,0.050993,0.658725
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",turning,polarizer,70,29,1.981,0.053608,0.040632,0.039813,0.051906,0.646402
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",free per assembly,wave plate,70,44,1.980,0.034222,0.040548,0.019616,0.023667,0.926489
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",free per assembly,polarizer,70,44,1.980,0.025427,0.015811,0.016953,0.018849,0.953369
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",free per assembly,wave plate,70,40,1.980,0.045627,0.037402,0.020929,0.034750,0.841511
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",free per assembly,polarizer,70,40,1.980,0.039587,0.025259,0.021712,0.030524,0.877714
+"published, scaled within 0.10","plate 10/3 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,wave plate,70,33,1.980,0.026372,0.032941,0.021893,0.018038,0.957299
+"published, scaled within 0.10","plate 10/3 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,polarizer,70,33,1.980,0.030310,0.023631,0.018781,0.021144,0.941327
+"published, scaled within 0.10","plate 10/3 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,wave plate,70,33,1.980,0.038193,0.038980,0.025621,0.034580,0.843064
+"published, scaled within 0.10","plate 10/3 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,polarizer,70,33,1.980,0.036876,0.033325,0.025013,0.034085,0.847519
+"published, scaled within 0.10","plate 10/3 deg + angles, RMS below 2 deg",fixed,wave plate,70,28,1.980,0.030425,0.030515,0.025592,0.019359,0.950812
+"published, scaled within 0.10","plate 10/3 deg + angles, RMS below 2 deg",fixed,polarizer,70,28,1.980,0.036746,0.023603,0.025463,0.026132,0.910378
+"published, scaled within 0.10","plate 10/3 deg + angles, RMS below 2 deg",turning,wave plate,70,28,1.981,0.061290,0.035038,0.053243,0.059966,0.528055
+"published, scaled within 0.10","plate 10/3 deg + angles, RMS below 2 deg",turning,polarizer,70,28,1.981,0.060722,0.037429,0.050805,0.060661,0.517055
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,wave plate,230,33,1.981,0.418354,0.050900,0.049320,0.055424,0.596845
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,polarizer,230,33,1.981,0.418501,0.062107,0.034636,0.046277,0.718933
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,wave plate,230,33,1.983,0.397678,0.038782,0.066382,0.069370,0.368418
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,polarizer,230,33,1.734,0.376311,0.039568,0.062271,0.070981,0.338751
+"published, scaled within 0.10","plate 3.6/1 deg + angles, RMS below 2 deg + step 4 nm and gap 10 nm",free per assembly,wave plate,70,43,1.980,0.038102,0.036474,0.018943,0.028715,0.891780
+"published, scaled within 0.10","plate 3.6/1 deg + angles, RMS below 2 deg + step 4 nm and gap 10 nm",free per assembly,polarizer,70,43,1.980,0.028771,0.016074,0.024080,0.021574,0.938914
+"published, scaled within 0.10",plate 3.6/1 deg + gain 0.02 + step 4 nm and gap 10 nm,free per assembly,wave plate,70,32,0.000,0.045578,0.040116,0.038072,0.035502,0.834584
+"published, scaled within 0.10",plate 3.6/1 deg + gain 0.02 + step 4 nm and gap 10 nm,free per assembly,polarizer,70,32,0.000,0.037191,0.040192,0.027833,0.025781,0.912768
+"published, scaled within 0.10",plate 3.6/1 deg,free per assembly,wave plate,70,27,0.000,0.065777,0.038589,0.055185,0.057675,0.563425
+"published, scaled within 0.10",plate 3.6/1 deg,free per assembly,polarizer,70,27,0.000,0.053750,0.038565,0.029010,0.042322,0.764917
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",fixed,wave plate,70,33,2.570,0.035837,0.037762,0.017239,0.025251,0.916315
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",fixed,polarizer,70,33,2.266,0.038504,0.035784,0.023616,0.026703,0.906418
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",turning,wave plate,70,33,3.077,0.040404,0.039535,0.014357,0.033159,0.855691
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",turning,polarizer,70,33,3.417,0.035302,0.027825,0.022601,0.030078,0.881265
+"published, scaled within 0.10",none,fixed,-,70,10,0.000,0.092904,0.033433,0.089063,0.087289,0.000000
+"published, scaled within 0.10",gain 0.02,fixed,-,70,11,0.000,0.082278,0.041369,0.069834,0.074741,0.266839
+"published, scaled within 0.10","angles, prior only",fixed,-,70,22,3.484,0.064567,0.037747,0.017803,0.056499,0.581053
+"published, scaled within 0.10",plate 3.6/1 deg,fixed,wave plate,70,16,0.000,0.067861,0.044638,0.056174,0.058586,0.549521
+"published, scaled within 0.10",plate 3.6/1 deg,fixed,polarizer,70,16,0.000,0.066777,0.062036,0.036664,0.056612,0.579368
+"published, scaled within 0.10",plate 3.6/1 deg,turning,wave plate,70,16,0.000,0.087295,0.039445,0.069672,0.084116,0.071379
+"published, scaled within 0.10",plate 3.6/1 deg,turning,polarizer,70,16,0.000,0.085613,0.037270,0.073702,0.087306,-0.000386
+"published, scaled within 0.10",plate 10/3 deg,fixed,wave plate,70,16,0.000,0.042316,0.066232,0.028007,0.027304,0.902159
+"published, scaled within 0.10",plate 10/3 deg,fixed,polarizer,70,16,0.000,0.052809,0.071160,0.029633,0.040639,0.783244
+"published, scaled within 0.10",plate 10/3 deg,turning,wave plate,70,16,0.000,0.082328,0.034206,0.075899,0.082496,0.106797
+"published, scaled within 0.10",plate 10/3 deg,turning,polarizer,70,16,0.000,0.082685,0.035827,0.078174,0.082587,0.104835
+"published, scaled within 0.10",step 4 nm and gap 10 nm,fixed,-,70,14,0.000,0.077018,0.033433,0.089063,0.070746,0.343121
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,wave plate,70,40,1.821,0.226102,0.034773,0.030847,0.022863,0.931395
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,polarizer,70,40,1.980,0.228729,0.024351,0.023027,0.019812,0.948485
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,wave plate,70,40,1.980,0.270030,0.059163,0.034738,0.032145,0.864388
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,polarizer,70,40,1.980,0.132395,0.033126,0.040058,0.025339,0.915734
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",free per assembly,wave plate,70,51,1.980,0.111662,0.040277,0.026087,0.028355,0.894480
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",free per assembly,polarizer,70,51,1.980,0.046672,0.014659,0.018586,0.017258,0.960912
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",free per assembly,wave plate,70,48,1.980,0.049991,0.038747,0.022336,0.029405,0.886522
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",free per assembly,polarizer,70,48,1.980,0.049619,0.020818,0.021220,0.023100,0.929965
+"none, smooth free optics","gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",fixed,-,70,34,2.927,0.308958,0.048868,0.052706,0.039338,0.796897
+"none, smooth free optics","plate 3.6/1 deg + angles, prior only + step 4 nm and gap 10 nm",fixed,wave plate,70,39,3.017,0.046029,0.035805,0.019009,0.030075,0.881287
+"none, smooth free optics","plate 3.6/1 deg + angles, prior only + step 4 nm and gap 10 nm",fixed,polarizer,70,39,2.809,0.043202,0.026709,0.019096,0.029916,0.882542
+"none, smooth free optics","plate 3.6/1 deg + angles, prior only + step 4 nm and gap 10 nm",turning,wave plate,70,39,2.412,0.202210,0.047669,0.034847,0.031175,0.872450
+"none, smooth free optics","plate 3.6/1 deg + angles, prior only + step 4 nm and gap 10 nm",turning,polarizer,70,39,3.082,0.047214,0.026257,0.039420,0.027431,0.901240
+"none, smooth free optics",plate 3.6/1 deg + gain 0.02 + step 4 nm and gap 10 nm,fixed,wave plate,70,28,0.000,0.061551,0.036320,0.040884,0.037702,0.813439
+"none, smooth free optics",plate 3.6/1 deg + gain 0.02 + step 4 nm and gap 10 nm,fixed,polarizer,70,28,0.000,0.046540,0.033402,0.026359,0.028770,0.891366
+"none, smooth free optics",plate 3.6/1 deg + gain 0.02 + step 4 nm and gap 10 nm,turning,wave plate,70,28,0.000,0.058824,0.064365,0.039383,0.031416,0.870469
+"none, smooth free optics",plate 3.6/1 deg + gain 0.02 + step 4 nm and gap 10 nm,turning,polarizer,70,28,0.000,0.077341,0.058092,0.052747,0.031211,0.872149
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, prior only",fixed,wave plate,70,37,2.841,0.042392,0.036954,0.018455,0.030479,0.878076
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, prior only",fixed,polarizer,70,37,2.587,0.046951,0.020045,0.024503,0.026918,0.904903
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, prior only",turning,wave plate,70,37,2.854,0.124697,0.053215,0.025664,0.030282,0.879645
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, prior only",turning,polarizer,70,37,2.665,0.128070,0.044626,0.040585,0.025016,0.917868
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",fixed,wave plate,70,40,1.865,0.243803,0.034747,0.031942,0.023256,0.929018
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",fixed,polarizer,70,40,2.538,0.033591,0.029454,0.026663,0.028226,0.895435
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",turning,wave plate,70,40,2.287,0.267064,0.059031,0.035447,0.032490,0.861457
+"none, smooth free optics","plate 3.6/1 deg + gain 0.02 + angles, prior only + step 4 nm and gap 10 nm",turning,polarizer,70,40,2.519,0.123949,0.028026,0.040846,0.025008,0.917919
+"none, smooth free optics",none,fixed,-,70,18,0.000,0.340337,0.033433,0.089063,0.087289,0.000000
+"none, smooth free optics",gain 0.02,fixed,-,70,19,0.000,0.324337,0.041369,0.069834,0.074543,0.270721
+"none, smooth free optics","angles, prior only",fixed,-,70,30,3.472,0.248991,0.036517,0.057044,0.059713,0.532023
+"none, smooth free optics",plate 3.6/1 deg,fixed,wave plate,70,24,0.000,0.078330,0.042010,0.057981,0.059201,0.540024
+"none, smooth free optics",plate 3.6/1 deg,fixed,polarizer,70,24,0.000,0.062284,0.032877,0.033422,0.052992,0.631439
+"none, smooth free optics",plate 3.6/1 deg,turning,wave plate,70,24,0.000,0.066501,0.052075,0.054365,0.056401,0.582505
+"none, smooth free optics",plate 3.6/1 deg,turning,polarizer,70,24,0.000,0.063612,0.068592,0.037183,0.047007,0.709996
+"none, smooth free optics",plate 10/3 deg,fixed,wave plate,70,24,0.000,0.056851,0.054306,0.022601,0.026930,0.904816
+"none, smooth free optics",plate 10/3 deg,fixed,polarizer,70,24,0.000,0.062924,0.046737,0.050707,0.038502,0.805438
+"none, smooth free optics",plate 10/3 deg,turning,wave plate,70,24,0.000,0.060362,0.075021,0.025104,0.027663,0.899569
+"none, smooth free optics",plate 10/3 deg,turning,polarizer,70,24,0.000,0.155792,0.073351,0.042984,0.041395,0.775104
+"none, smooth free optics",step 4 nm and gap 10 nm,fixed,-,70,21,0.000,0.100534,0.033433,0.089063,0.080083,0.158288
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed within 5 deg,polarizer,70,45,1.980,0.035285,0.036087,0.024081,0.024183,0.923247
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed within 10 deg,polarizer,70,45,1.980,0.034211,0.036652,0.021631,0.023857,0.925300
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed within 20 deg,polarizer,70,45,1.980,0.033032,0.035010,0.018114,0.023462,0.927757
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed within 40 deg,polarizer,70,45,1.980,0.029959,0.030917,0.017259,0.024224,0.922984
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning within 5 deg,polarizer,70,45,1.980,0.037985,0.030480,0.031670,0.034267,0.845889
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning within 10 deg,polarizer,70,45,1.980,0.034961,0.028047,0.032440,0.030613,0.877001
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning within 20 deg,polarizer,70,45,1.980,0.030910,0.025200,0.035679,0.024902,0.918613
+"published, scaled within 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning within 40 deg,polarizer,70,45,1.981,0.028602,0.023649,0.029517,0.020149,0.946717
+"published, scaled within 0.40 (metallic) and 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,wave plate,70,33,1.980,0.031104,0.039882,0.021634,0.023055,0.930236
+"published, scaled within 0.40 (metallic) and 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",fixed,wave plate,70,29,1.980,0.036333,0.039275,0.022346,0.032769,0.859067
+"published, scaled within 0.40 (metallic) and 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",fixed,polarizer,70,33,1.980,0.030964,0.034438,0.021621,0.025263,0.916239
+"published, scaled within 0.40 (metallic) and 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",fixed,polarizer,70,29,1.980,0.038420,0.036727,0.023433,0.035404,0.835497
+"published, scaled within 0.40 (metallic) and 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,wave plate,70,33,1.980,0.039677,0.039495,0.025501,0.034417,0.844537
+"published, scaled within 0.40 (metallic) and 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",turning,wave plate,70,29,1.981,0.051142,0.039049,0.039860,0.048583,0.690216
+"published, scaled within 0.40 (metallic) and 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg + step 4 nm and gap 10 nm",turning,polarizer,70,33,1.980,0.037568,0.030807,0.030109,0.035092,0.838377
+"published, scaled within 0.40 (metallic) and 0.10","plate 3.6/1 deg + gain 0.02 + angles, RMS below 2 deg",turning,polarizer,70,29,1.981,0.050964,0.033549,0.043881,0.049423,0.679418
